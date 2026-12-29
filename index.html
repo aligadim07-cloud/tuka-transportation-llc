@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Tuka Transportation LLC — safe freight, secure delivery, on-time every time.">
+  <title>Tuka Transportation LLC | Freight Services</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#top" aria-label="Tuka Transportation home">
+      <img src="assets/tuka-logo-icon.jpg" alt="Tuka Transportation LLC logo">
+    </a>
+    <nav aria-label="Main navigation">
+      <a href="#services">Services</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <a class="button button-red header-cta" href="#contact">Request service <span aria-hidden="true">↗</span></a>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow"><span></span> Tuka Transportation LLC</p>
+        <h1>Safe freight.<br><span>Secure delivery.</span></h1>
+        <p class="tagline">On-time every time.</p>
+        <p class="intro">Reliable transportation for your business. Tell us what you need moved and our team will be in touch with a freight quote.</p>
+        <a class="button button-red" href="#contact">Request a service <span aria-hidden="true">↗</span></a>
+        <a class="call-link" href="tel:+13092033503">Call us: +1 309 203 3503</a>
+      </div>
+      <div class="hero-art">
+        <img src="assets/tuka-transportation.jpg" alt="Tuka Transportation truck and delivery van">
+      </div>
+    </section>
+
+    <section class="services" id="services">
+      <div class="section-title">
+        <p class="eyebrow dark"><span></span> Transportation services</p>
+        <h2>Ready to move your freight?</h2>
+      </div>
+      <div class="service-list">
+        <article><span>01</span><h3>Freight transportation</h3><p>Dependable delivery for business shipments.</p></article>
+        <article><span>02</span><h3>Pickup &amp; delivery</h3><p>Coordinate your shipment from origin to destination.</p></article>
+        <article><span>03</span><h3>Service requests</h3><p>Share your route and shipment needs for a quote.</p></article>
+      </div>
+    </section>
+
+    <section class="contact" id="contact">
+      <div class="contact-copy">
+        <p class="eyebrow"><span></span> Get in touch</p>
+        <h2>Ready to ship<br>with confidence?</h2>
+        <p>Contact Tuka Transportation LLC for a reliable freight quote, safe handling, on-time delivery, and service you can trust.</p>
+        <div class="contact-details">
+          <a href="tel:+13092033503"><strong>Phone</strong> +1 309 203 3503</a>
+          <a href="mailto:tuka.transportation1@gmail.com"><strong>Email</strong> tuka.transportation1@gmail.com</a>
+          <p><strong>Address</strong> 5841 N Artesian Avenue, Chicago, IL 60659</p>
+        </div>
+      </div>
+      <form id="quoteForm">
+        <h3>Request a freight quote</h3>
+        <div class="form-row">
+          <label>Pickup location
+            <input type="text" name="from" placeholder="City, state" required>
+          </label>
+          <label>Delivery location
+            <input type="text" name="to" placeholder="City, state" required>
+          </label>
+        </div>
+        <div class="form-row">
+          <label>Your name
+            <input type="text" name="name" placeholder="Full name" required>
+          </label>
+          <label>Phone
+            <input type="tel" name="phone" placeholder="+1 000 000 0000" required>
+          </label>
+        </div>
+        <label>Email
+          <input type="email" name="email" placeholder="you@example.com" required>
+        </label>
+        <label>How can we help?
+          <textarea name="details" rows="4" placeholder="Shipment details or message" required></textarea>
+        </label>
+        <button type="submit" class="button button-red">Send service request <span aria-hidden="true">↗</span></button>
+        <p class="form-status" id="formStatus" role="status"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-main">
+      <a class="footer-brand" href="#top"><img src="assets/tuka-logo-icon.jpg" alt="Tuka Transportation LLC logo"></a>
+      <p>Safe freight. Secure delivery. On-time every time.</p>
+      <a href="tel:+13092033503">Tel: +1 309 203 3503</a>
+      <a href="mailto:tuka.transportation1@gmail.com">Email: Tuka Transportation</a>
+    </div>
+    <div class="footer-legal">
+      <span>© 2026 Tuka Transportation LLC. All rights reserved.</span>
+      <span class="designer-credit">Designed by Ali.UXD · Tel: +1 718 916 5130</span>
+    </div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>

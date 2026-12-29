@@ -1,0 +1,118 @@
+:root {
+  --blue: #164fbd;
+  --blue-dark: #0d1b33;
+  --red: #d30d20;
+  --black: #111318;
+  --muted: #667080;
+  --paper: #f5f6f8;
+}
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; color: var(--black); background: #fff; font-family: Arial, Helvetica, sans-serif; }
+a { color: inherit; text-decoration: none; }
+
+.topbar {
+  height: 96px;
+  padding: 8px 6%;
+  display: flex;
+  align-items: center;
+  gap: 32px;
+  background: #fff;
+  border-bottom: 1px solid #e8ebf0;
+}
+.brand { display: flex; align-items: center; margin-right: auto; height: 86px; }
+.brand img { display: block; width: 88px; height: 84px; object-fit: contain; }
+.topbar nav { display: flex; gap: 32px; font-size: 14px; font-weight: 700; }
+.topbar nav a:hover, footer a:hover { color: var(--red); }
+.button { display: inline-flex; align-items: center; justify-content: space-between; gap: 24px; padding: 15px 19px; border: 0; font: inherit; font-size: 14px; font-weight: 700; cursor: pointer; }
+.button-red { background: var(--red); color: white; }
+.button-red:hover { background: #b60a1a; }
+.header-cta { font-size: 13px; }
+
+.hero {
+  min-height: 560px;
+  display: grid;
+  grid-template-columns: .9fr 1.1fr;
+  align-items: center;
+  gap: 4%;
+  padding: 52px 6%;
+  background: linear-gradient(110deg, #f7f8fa 0%, #fff 62%);
+  overflow: hidden;
+}
+.hero-copy { max-width: 520px; padding: 24px 0; }
+.eyebrow { display: flex; align-items: center; gap: 10px; margin: 0 0 20px; color: var(--blue); font-size: 12px; font-weight: 800; letter-spacing: .14em; text-transform: uppercase; }
+.eyebrow span { width: 25px; height: 3px; background: var(--red); }
+.hero h1, .contact h2 { margin: 0; color: var(--black); font-size: clamp(42px, 5vw, 68px); line-height: 1.02; letter-spacing: -.04em; }
+.hero h1 span { color: var(--blue); }
+.tagline { margin: 17px 0 10px; color: var(--red); font-size: 20px; font-weight: 800; }
+.intro { max-width: 440px; margin: 0 0 25px; color: var(--muted); font-size: 16px; line-height: 1.7; }
+.call-link { display: block; width: max-content; margin-top: 20px; color: var(--blue); font-size: 14px; font-weight: 700; }
+.hero-art { display: flex; justify-content: center; align-items: center; min-width: 0; }
+.hero-art img { display: block; width: min(100%, 680px); max-height: 450px; object-fit: contain; }
+
+.services { padding: 76px 6%; background: var(--blue-dark); color: white; }
+.section-title { margin-bottom: 30px; }
+.eyebrow.dark { color: var(--blue); }
+.section-title h2 { margin: 0; font-size: clamp(30px, 3.5vw, 44px); }
+.service-list { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1px; background: rgba(255,255,255,.18); border: 1px solid rgba(255,255,255,.18); }
+.service-list article { min-height: 170px; padding: 23px; background: var(--blue-dark); }
+.service-list article > span { color: #ff6571; font-size: 12px; font-weight: 800; }
+.service-list h3 { margin: 20px 0 8px; font-size: 18px; }
+.service-list p { margin: 0; color: #c3ccda; font-size: 14px; line-height: 1.6; }
+
+.contact { display: grid; grid-template-columns: .8fr 1.2fr; gap: 8%; padding: 82px 6%; background: var(--paper); }
+.contact-copy > p:not(.eyebrow) { max-width: 430px; margin: 20px 0; color: var(--muted); line-height: 1.7; }
+.contact h2 { font-size: clamp(38px, 4vw, 54px); }
+.contact-details { display: grid; gap: 14px; margin-top: 28px; font-size: 13px; }
+.contact-details a, .contact-details p { margin: 0; line-height: 1.5; overflow-wrap: anywhere; }
+.contact-details strong { display: block; margin-bottom: 4px; color: var(--blue); font-size: 11px; text-transform: uppercase; letter-spacing: .08em; }
+form { padding: 30px; background: white; border-top: 4px solid var(--red); box-shadow: 0 10px 35px rgba(13,27,51,.07); }
+form h3 { margin: 0 0 24px; font-size: 23px; }
+.form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 15px; }
+form label { display: block; margin-bottom: 15px; color: #353b45; font-size: 12px; font-weight: 700; }
+input, textarea { width: 100%; margin-top: 7px; padding: 13px; border: 1px solid #d8dde5; border-radius: 0; background: #fbfcfd; color: var(--black); font: inherit; font-size: 14px; }
+input:focus, textarea:focus { outline: 2px solid rgba(22,79,189,.25); border-color: var(--blue); }
+textarea { resize: vertical; }
+.form-status { min-height: 18px; margin: 12px 0 0; color: var(--blue); font-size: 12px; }
+
+footer { padding: 18px 6% 0; background: var(--black); color: white; font-size: 12px; }
+.footer-main { min-height: 116px; display: flex; align-items: center; justify-content: space-between; gap: 24px; }
+.footer-brand img { display: block; width: 124px; height: 116px; object-fit: contain; background: white; }
+.footer-main p { color: #c1c5cb; font-size: 16px; }
+.footer-main > a:not(.footer-brand) { font-size: 15px; font-weight: 700; }
+.footer-legal { display: flex; justify-content: space-between; gap: 18px; padding: 15px 0; border-top: 1px solid #34383f; color: #c1c5cb; font-size: 11px; }
+.footer-legal .designer-credit { font-size: 10px; }
+
+@media (max-width: 760px) {
+  .topbar { height: 82px; padding: 7px 5%; gap: 16px; }
+  .brand { height: 72px; }
+  .brand img { width: 72px; height: 70px; }
+  .topbar nav { gap: 16px; font-size: 13px; }
+  .header-cta { padding: 12px; gap: 10px; font-size: 12px; }
+  .hero { grid-template-columns: 1fr; gap: 10px; padding: 45px 6% 35px; }
+  .hero-copy { padding: 10px 0 0; }
+  .hero-art img { max-height: 350px; }
+  .services, .contact { padding: 58px 6%; }
+  .service-list { grid-template-columns: 1fr; }
+  .service-list article { min-height: unset; }
+  .service-list h3 { margin-top: 10px; }
+  .contact { grid-template-columns: 1fr; gap: 30px; }
+  footer { padding-top: 14px; }
+  .footer-main { flex-wrap: wrap; justify-content: flex-start; gap: 14px 24px; padding-bottom: 16px; }
+  .footer-brand { width: 100%; }
+  .footer-brand img { width: 104px; height: 96px; }
+  .footer-main p { font-size: 15px; }
+  .footer-main > a:not(.footer-brand) { font-size: 14px; }
+}
+
+@media (max-width: 460px) {
+  .topbar { gap: 8px; }
+  .brand img { width: 66px; height: 66px; }
+  .topbar nav { gap: 10px; font-size: 12px; }
+  .header-cta { padding: 11px 9px; font-size: 11px; }
+  .hero h1 { font-size: 42px; }
+  .form-row { grid-template-columns: 1fr; gap: 0; }
+  form { padding: 22px 18px; }
+  .footer-legal { flex-direction: column; gap: 8px; }
+}
